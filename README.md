@@ -1,27 +1,26 @@
 # personal-website
 
-Hey, welcome to my digital notebook. 👋
-
-I'm a CS student at the University of Cambodia who loves building things for the web — from interactive frontends with React and Vue to APIs and databases on the backend. This portfolio is where I write down what I'm working on, what I've learned, and what I'm curious about next.
-
-The notebook theme isn't just for looks — it reminds me that everything is a work in progress. Ideas get scribbled, revised, and sometimes coffee-stained along the way.
-
-## What's inside
-
-- Projects I've built
-- Skills I'm actively using
-- Ways to get in touch
+The source of [khavoudom.com](https://khavoudom.com), my portfolio: who I am, the projects I've built, the tools I use, and how to reach me.
 
 ## Built with
 
-- **Next.js 16** (App Router)
+- **Next.js 16** (App Router) and **React 19**
 - **Tailwind CSS v4**
-- **Caveat** + **Special Elite** fonts
+- **TypeScript**
+- Space Grotesk, Inter, JetBrains Mono and Noto Sans Khmer (Google Fonts)
 
-## Running locally
+## Run it locally
 
 ```bash
-npm run dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) and take a look around.
+## Where things live
+
+- `data/site.ts`: all the text, links, projects and skills. Edit this to update content.
+- `components/`: one component per section (Header, Hero, About, Stack, Projects, Contact).
+- `app/globals.css`: the design tokens (colours, fonts, breakpoints) as Tailwind theme values.
+- `app/layout.tsx`: page metadata and SEO.
+- `public/assets/oudom.jpg`: profile photo.
